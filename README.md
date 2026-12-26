@@ -1,8 +1,8 @@
-# Shikor Studio CMS (v3.0.2)
+# Shikor Studio CMS (v3.0.3)
 
 > A powerful, industry-agnostic **Universal Dynamic CMS, Interactive Visual Hotspot Mapper & White-Label Management Platform**. Built for any business, product catalog, visual portfolio, or enterprise workflow.
 
-[![Version](https://img.shields.io/badge/version-3.0.2-blue.svg)](https://github.com/SHIKORVIZ/shikor_cms/releases)
+[![Version](https://img.shields.io/badge/version-3.0.3-blue.svg)](https://github.com/SHIKORVIZ/shikor_cms/releases)
 [![PHP](https://img.shields.io/badge/PHP-7.4%20|%208.0%20|%208.1%20|%208.2-777bb4.svg)](https://php.net)
 [![MySQL](https://img.shields.io/badge/MySQL-5.7%2B%20|%20MariaDB-4479a1.svg)](https://mysql.com)
 [![Platform](https://img.shields.io/badge/Platform-Universal%20CMS-indigo.svg)](#features)
@@ -99,7 +99,7 @@ Upon fresh installation or download, use these universal credentials to access t
 ### Deploying on cPanel / Shared Hosting
 
 1. **Download Release Package**:  
-   Download `shikor_cms_v3.0.2_release.zip` from [GitHub Releases](https://github.com/SHIKORVIZ/shikor_cms/releases).
+   Download `shikor_cms_v3.0.3_release.zip` from [GitHub Releases](https://github.com/SHIKORVIZ/shikor_cms/releases).
 
 2. **Upload & Extract**:  
    In cPanel File Manager, upload the ZIP archive to your root directory or subdomain folder and click **Extract**.
